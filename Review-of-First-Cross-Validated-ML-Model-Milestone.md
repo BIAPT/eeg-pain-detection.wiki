@@ -1,0 +1,4 @@
+# Report
+- I was able to build the full preprocessing_pipeline and the machine learning setup by splitting the codebase into one part that was being processed in MATLAB and another one in Python. The preprocessing should be done in MATLAB since most of our feature engineering code is in MATLAB (NeuroAlgo).
+- There are some participants that needed to be rejected, I need to find a way to automatically populate them in the feature to maximize the size of the training data.
+- I had to cut corner for the feature engineering part however, since I only took a very simple one (avg_power_alpha). I should review the papers proposed by Don/Chloe and take the best features from them.
